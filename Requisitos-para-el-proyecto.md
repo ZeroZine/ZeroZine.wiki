@@ -1,0 +1,1 @@
+Aquí os vamos a explicar que hace falta para poder aportar a la página:
