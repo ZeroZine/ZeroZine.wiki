@@ -16,3 +16,28 @@ Este botón te llevará directamente al repositorio:
 
 ![](https://i.gyazo.com/1d8edcf2a1c2ec5a8580530b79067d18.png)
 
+Aquí podrás tranquilamente escribir tus cambios (debes de ir a donde quieras escribir el articulo y darle a **Create New File**)
+
+![](https://i.gyazo.com/9a35e0ae268dc05aadcc599ffef5eb26.png)
+
+![](https://i.gyazo.com/11392669feaecb01cfc310faa00e5c44.png)
+
+(Así es como quedaría)
+
+Una vez termines de editar el articulo debes de dirigirte a la seccion **Pull Request** de tu repo local y crear una nueva PR (click en **New Pull Request**):
+
+![](https://i.gyazo.com/2704b29a07c34035e4fe2f518003525c.png)
+
+Si todo va bien debería de dejarte hacer una Pull Request, clicando en **Create Pull Request**:
+
+![](https://i.gyazo.com/c9136583970d8aea9c5f33c9d667b565.png)
+
+(Si hay algún problema, contacta con los admins) <-- link a página de contacto en la wiki
+
+Lo ideal sería que escribieses un motivo, una vez escrito todo, solo es darle nuevamente a **Create Pull Request**:
+
+![](https://i.gyazo.com/f6d6f9467c545c4f981a35529c2479d3.png)
+
+El resultado sería este:
+
+![](https://i.gyazo.com/f0b75aba29def911d7e091a7d1d134f0.png)
