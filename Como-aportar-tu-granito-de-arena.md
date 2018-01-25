@@ -41,3 +41,7 @@ Lo ideal sería que escribieses un motivo, una vez escrito todo, solo es darle n
 El resultado sería este:
 
 ![](https://i.gyazo.com/f0b75aba29def911d7e091a7d1d134f0.png)
+
+Ya solo sería que nosotros hiciésemos revisión de todo y chan chan. Si todo va bien tu articulo debería aparecer en unas horas en el repo oficial.
+
+**Un saludo.**
