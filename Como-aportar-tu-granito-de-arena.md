@@ -1,0 +1,1 @@
+En este tutorial os vamos a explicar como aportar vuestro propio granito de arena a este proyecto si decidis colaborar.
