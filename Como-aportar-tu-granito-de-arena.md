@@ -32,7 +32,7 @@ Si todo va bien debería de dejarte hacer una Pull Request, clicando en **Create
 
 ![](https://i.gyazo.com/c9136583970d8aea9c5f33c9d667b565.png)
 
-(Si hay algún problema, contacta con los admins) <-- link a página de contacto en la wiki
+(Si hay algún problema, pregunta en http://t.me/ehnrevista o abre una issue en https://github.com/EHNRevista/ezine/issues )
 
 Lo ideal sería que escribieses un motivo, una vez escrito todo, solo es darle nuevamente a **Create Pull Request**:
 
