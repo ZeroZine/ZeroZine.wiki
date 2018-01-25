@@ -1,4 +1,4 @@
-Lista de artículos primera edición:
+Lista de artículos primera edición :
 
 kub0x
 
