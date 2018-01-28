@@ -1,6 +1,6 @@
 Welcome to the ezine wiki!
 
-El objetivo de este proyecto es tener una revista comunitaria donde compartir nuestros conocimientos.
+El objetivo de este proyecto es tener una revista comunitaria y mensual donde compartir nuestros conocimientos. 
 
 Para colaborar se deberán seguir los siguientes pasos: 
   1. Revisar que no haya un artículo con la misma temática en la [sección de artículos](https://github.com/EHNRevista/ezine/wiki/Articulos)
