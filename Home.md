@@ -1,4 +1,4 @@
-Welcome to the ezine wiki!
+Welcome to the ZeroZine wiki!
 
 El objetivo de este proyecto es tener una revista comunitaria y mensual donde compartir nuestros conocimientos. 
 
